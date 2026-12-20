@@ -1,7 +1,10 @@
+import { Injectable } from "@angular/core";
 import { Iproduct } from "../models/products/product.model";
 
 
-
+@Injectable({
+    providedIn : 'root'
+})
 export class ProductService {
 
     products : Iproduct[] = [
