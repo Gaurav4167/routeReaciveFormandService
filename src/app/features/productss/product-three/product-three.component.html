@@ -1,0 +1,28 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between mt-2 p-2" *ngFor="let product of productsArr">
+                            <h3>
+                                {{product.pName}}
+                            </h3>
+                            <!-- "Helo" -->
+
+                            <div>
+                                <button mat-raised-button mat-mini-fab class="ml-2" color="primary">
+                                    <mat-icon>edit</mat-icon>
+                                </button>
+                                <button (click)="onRemove(product.id)" mat-raised-button mat-mini-fab class="ml-2" color="warn">
+                                    <mat-icon>delete</mat-icon>
+                                </button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
